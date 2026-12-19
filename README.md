@@ -2,6 +2,8 @@
 
 Design a neural network by dragging layers onto a canvas, train it on your GPU in the browser, and take the trained weights to PyTorch.
 
+**Try it live: https://webnet-92yc.onrender.com**
+
 Training runs on WebGPU, which on a Mac means Metal. Nothing is uploaded: the data, the model and the training loop all stay in the tab.
 
 ## Run it
